@@ -1,0 +1,1 @@
+import"./sistem.LZGNRiPD.js";
