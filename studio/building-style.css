@@ -538,7 +538,14 @@
 /* konum kutuları (X / Z cm) telefonda yok: yer sürükleyerek verilir (kullanıcı 2026-12-16: koordinat yazısı çıkmasın) */
 @media(max-width:700px){#flexa-building-studio .fb-xy{display:none}}
 /* Telefon, PAX tarzı (kullanıcı 2026-12-18) — adım 1: üst çubuk yok; sahnenin üstünde solda geri + yeni (yuvarlak), sağda Paylaş · Teklif al hapı */
-.fb-ust-teklif{display:none}
+/* Bilgisayarda da görünür: sağ üstte sarı asıl düğme, Paylaş ikincil (kullanıcı 2026-12-23) */
+@media(min-width:701px){
+ .fb-paylas-alan{display:flex;align-items:center;gap:8px}
+ #flexa-building-studio .fb-ust-paylas{padding:0 16px 0 13px;background:var(--soft);color:var(--ink)}
+ #flexa-building-studio .fb-ust-paylas:hover{background:#e4e3df}
+ #flexa-building-studio .fb-ust-teklif{display:flex;align-items:center;height:38px;padding:0 20px;border-radius:var(--pill);background:#F2B300;color:#141414;font-size:14px;font-weight:650;white-space:nowrap;transition:background .15s}
+ #flexa-building-studio .fb-ust-teklif:hover{background:#FFC61A}
+}
 @media(max-width:700px){
  #flexa-building-studio{grid-template-rows:minmax(0,1fr)}   /* başlık akıştan çıktı: tek satır, sahne en üstten başlar */
  .fb-start-guide{top:calc(50% + 28px)}   /* üstteki düğmelerin altında kalsın */
